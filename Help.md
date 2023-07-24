@@ -1,14 +1,14 @@
 # Changing between variants
 
-In HoneycombNG's @Resources folder; there are 3 .inc files `base.inc, base_clear.inc, and base_mono.inc` rename the mono or clear one to `base.inc` and click `Refresh all` in the Rainmeter menu to use it.
+In HoneycombNG's @Resources folder; there is a config.inc file, can be swapped between `default`,`mono`,and `clear` in `Base=`. Afterwards, click `Refresh all` in the Rainmeter menu to use it.
 
 # Changing the size of all icons at once
 
-In `base.inc` found in @Resources, you can change the `HoneycombSize=` setting to make them smaller or larger. Does not work well on the CPU and RAM meters.
+In `config.inc` found in @Resources, you can change the `HoneycombSize=` setting to make them smaller or larger. Does not work well on the CPU and RAM meters.
 
 # Changing colors of all icons
 
-In `base.inc`; Some variables can be added to the [Variables] section to change the colors
+In `config.inc`; Some variables can be found to change the colors
 
 - `IconColor=` - The color of the foreground icon
 - `BaseColor=` - The color of the honeycomb base
